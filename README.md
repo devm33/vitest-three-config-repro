@@ -1,0 +1,1 @@
+# vitest-three-config-repro
